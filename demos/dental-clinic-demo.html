@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Smile Studio Dental Clinic — Dental Clinic Website Demo</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" />
+  <link rel="stylesheet" href="demo-base.css" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface-alt: #f0f9f8;
+      --accent: #0f766e;
+      --accent-hover: #115e59;
+      --accent-soft: #e6f4f3;
+    }
+
+    .form-grid {
+      display: grid;
+      gap: 1rem;
+      max-width: 34rem;
+    }
+
+    .field label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.375rem;
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      min-height: 2.75rem;
+      padding: 0.625rem 0.75rem;
+      font-family: inherit;
+      font-size: 1rem;
+      color: var(--text);
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.5rem;
+    }
+
+    .form-status {
+      margin-top: 0.5rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <div class="demo-banner">
+    <div class="container demo-banner-inner">
+      <a class="back-link" href="../index.html#projects">&larr; Back to Portfolio</a>
+      <span>Anonymized Demo &middot; Fictional Business Details</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">Smile Studio Dental Clinic</a>
+      <nav class="nav-links" aria-label="Clinic navigation">
+        <a href="#treatments">Treatments</a>
+        <a href="#clinic-info">Clinic Info</a>
+        <a href="#appointment">Book Visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">Orthodontics &amp; Preventive Care</span>
+        <h1 class="hero-title">Gentle, clear dental care for every stage of your smile.</h1>
+        <p class="hero-lead">
+          Smile Studio Dental Clinic is a sample clinic website structured to help patients explore treatments, check consultation hours, and request an appointment from mobile.
+        </p>
+        <div class="hero-actions">
+          <a href="#appointment" class="btn btn-primary">Request Appointment</a>
+          <a href="#treatments" class="btn btn-secondary">View Treatments</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="treatments" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Dental Treatments</h2>
+        <ul class="grid grid-2">
+          <li class="card">
+            <h3 class="card-title">Orthodontics &amp; Clear Aligners</h3>
+            <p class="muted">Custom alignment plans for teens and adults with regular progress checkups.</p>
+          </li>
+          <li class="card">
+            <h3 class="card-title">Routine Checkups &amp; Cleaning</h3>
+            <p class="muted">Thorough exams, gentle scaling, and preventive guidance for healthy gums.</p>
+          </li>
+          <li class="card">
+            <h3 class="card-title">Restorative &amp; Cavity Care</h3>
+            <p class="muted">Tooth-colored fillings and comfortable care designed to preserve natural teeth.</p>
+          </li>
+          <li class="card">
+            <h3 class="card-title">Pediatric Dental Visits</h3>
+            <p class="muted">Calm, friendly first visits tailored to help children feel at ease.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="clinic-info" class="section">
+      <div class="container">
+        <h2 class="section-title">Clinic Hours &amp; Details</h2>
+        <div class="grid grid-2">
+          <div class="card">
+            <h3 class="card-title">Consultation Hours</h3>
+            <p class="muted">Monday – Saturday: 9:30 AM – 6:30 PM</p>
+            <p class="muted">Sunday: By prior appointment</p>
+          </div>
+          <div class="card">
+            <h3 class="card-title">Location &amp; Front Desk</h3>
+            <p class="muted">18 Sample Avenue, Sample City</p>
+            <p class="muted">Phone: +91 00000 00000 &middot; hello@example.com</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="appointment" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Request a Consultation</h2>
+        <form id="demo-appointment-form" class="card form-grid">
+          <div class="field">
+            <label for="patient-name">Full Name</label>
+            <input id="patient-name" name="name" type="text" placeholder="Your name" required />
+          </div>
+
+          <div class="field">
+            <label for="visit-type">Service Needed</label>
+            <select id="visit-type" name="service">
+              <option>Routine Checkup &amp; Cleaning</option>
+              <option>Orthodontic Consultation</option>
+              <option>Restorative Care</option>
+              <option>Pediatric Visit</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="visit-date">Preferred Date</label>
+            <input id="visit-date" name="date" type="date" required />
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send Request</button>
+          <p id="form-status" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Smile Studio Dental Clinic (Sample Website Demo) &middot; Fictional details for portfolio demonstration</p>
+    </div>
+  </footer>
+
+  <script>
+    const form = document.getElementById('demo-appointment-form');
+    const status = document.getElementById('form-status');
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const name = document.getElementById('patient-name').value.trim();
+      const service = document.getElementById('visit-type').value;
+      status.textContent = `Demo confirmation: Request noted for ${name || 'visitor'} (${service}).`;
+      form.reset();
+    });
+  </script>
+</body>
+</html>

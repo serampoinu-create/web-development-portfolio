@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Brew &amp; Bite Cafe — Coffee &amp; Bakery Website Demo</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" />
+  <link rel="stylesheet" href="demo-base.css" />
+  <style>
+    :root {
+      --bg: #fdf8f3;
+      --surface-alt: #f5ebe0;
+      --accent: #8c5332;
+      --accent-hover: #724226;
+      --accent-soft: #f2e2d4;
+    }
+
+    .hero-centered {
+      text-align: center;
+    }
+
+    .hero-centered .hero-lead {
+      margin-inline: auto;
+    }
+
+    .hero-centered .hero-actions {
+      justify-content: center;
+    }
+
+    .specials-box {
+      padding: 1.5rem;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      display: grid;
+      gap: 0.75rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="demo-banner">
+    <div class="container demo-banner-inner">
+      <a class="back-link" href="../index.html#projects">&larr; Back to Portfolio</a>
+      <span>Anonymized Demo &middot; Fictional Business Details</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">Brew &amp; Bite Cafe</a>
+      <nav class="nav-links" aria-label="Cafe navigation">
+        <a href="#favorites">Menu Favorites</a>
+        <a href="#specials">Daily Bakes</a>
+        <a href="#visit">Visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="section hero-centered">
+      <div class="container">
+        <span class="eyebrow">Coffee &amp; Pastries</span>
+        <h1 class="hero-title">Freshly roasted espresso and warm bakes every morning.</h1>
+        <p class="hero-lead">
+          Brew &amp; Bite Cafe is a sample neighborhood coffee shop site crafted to highlight signature drinks, oven-fresh pastries, and quick takeaway contact.
+        </p>
+        <div class="hero-actions">
+          <a href="#favorites" class="btn btn-primary">See Menu Favorites</a>
+          <a href="#visit" class="btn btn-secondary">Find the Cafe</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="favorites" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Signature Drinks &amp; Bakes</h2>
+        <ul class="grid grid-3">
+          <li class="card">
+            <div class="card-head">
+              <h3 class="card-title">Caramel Flat White</h3>
+              <span class="price">&#8377;160</span>
+            </div>
+            <p class="muted">Double espresso folded with velvety steamed milk and house caramel.</p>
+          </li>
+
+          <li class="card">
+            <div class="card-head">
+              <h3 class="card-title">Butter Croissant</h3>
+              <span class="price">&#8377;130</span>
+            </div>
+            <p class="muted">Flaky, golden pastry baked fresh in small batches each morning.</p>
+          </li>
+
+          <li class="card">
+            <div class="card-head">
+              <h3 class="card-title">Cold Brew Tonic</h3>
+              <span class="price">&#8377;170</span>
+            </div>
+            <p class="muted">Slow-steeped coffee served chilled over ice with a slice of orange.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="specials" class="section">
+      <div class="container">
+        <div class="specials-box">
+          <span class="eyebrow">Weekend Combo</span>
+          <h2 class="section-title">Morning Coffee &amp; Pastry Pairing</h2>
+          <p class="muted">
+            Pair any regular espresso drink with a warm croissant or cinnamon roll before 11:00 AM for &#8377;250.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Hours &amp; Takeaway Orders</h2>
+        <div class="grid grid-2">
+          <div class="card">
+            <h3 class="card-title">Hours</h3>
+            <p class="muted">Daily: 7:30 AM – 9:00 PM</p>
+          </div>
+          <div class="card">
+            <h3 class="card-title">Location &amp; Contact</h3>
+            <p class="muted">24 Sample Market Road, Sample City</p>
+            <p class="muted">Phone: +91 00000 00000 &middot; hello@example.com</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Brew &amp; Bite Cafe (Sample Website Demo) &middot; Fictional details for portfolio demonstration</p>
+    </div>
+  </footer>
+</body>
+</html>

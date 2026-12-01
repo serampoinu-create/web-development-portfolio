@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Green Leaf Cafe — Cafe Website Demo</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" />
+  <link rel="stylesheet" href="demo-base.css" />
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface-alt: #f1efe9;
+      --accent: #3d5a45;
+      --accent-hover: #2f4736;
+      --accent-soft: #ebf2ec;
+    }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .filter-btn {
+      min-height: 2.75rem;
+      padding: 0.5rem 1rem;
+      font-family: inherit;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .filter-btn.is-active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    .is-hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="demo-banner">
+    <div class="container demo-banner-inner">
+      <a class="back-link" href="../index.html#projects">&larr; Back to Portfolio</a>
+      <span>Anonymized Demo &middot; Fictional Business Details</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">Green Leaf Cafe</a>
+      <nav class="nav-links" aria-label="Cafe navigation">
+        <a href="#menu">Menu</a>
+        <a href="#hours">Hours &amp; Location</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">Fresh &amp; Seasonal</span>
+        <h1 class="hero-title">Warm coffee, honest plates, and a quiet corner to unwind.</h1>
+        <p class="hero-lead">
+          Welcome to Green Leaf Cafe — a sample local cafe website designed so guests can check daily specials, browse menu prices, and find opening hours in seconds.
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">Explore Menu</a>
+          <a href="#hours" class="btn btn-secondary">Hours &amp; Directions</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Seasonal Menu</h2>
+
+        <div class="filter-row" role="group" aria-label="Filter menu items">
+          <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="coffee">Coffee &amp; Tea</button>
+          <button type="button" class="filter-btn" data-filter="plates">Brunch Plates</button>
+        </div>
+
+        <ul class="grid grid-2" id="menu-list">
+          <li class="card" data-category="coffee">
+            <div class="card-head">
+              <h3 class="card-title">House Pour-Over</h3>
+              <span class="price">&#8377;140</span>
+            </div>
+            <p class="muted">Single-origin medium roast brewed to order, served hot or over ice.</p>
+          </li>
+
+          <li class="card" data-category="coffee">
+            <div class="card-head">
+              <h3 class="card-title">Spiced Matcha Latte</h3>
+              <span class="price">&#8377;180</span>
+            </div>
+            <p class="muted">Stone-ground green tea whisked with steamed milk and warm cardamom.</p>
+          </li>
+
+          <li class="card" data-category="plates">
+            <div class="card-head">
+              <h3 class="card-title">Herb Toast &amp; Poached Eggs</h3>
+              <span class="price">&#8377;220</span>
+            </div>
+            <p class="muted">Toasted sourdough topped with garden greens, cherry tomatoes, and herbs.</p>
+          </li>
+
+          <li class="card" data-category="plates">
+            <div class="card-head">
+              <h3 class="card-title">Garden Grain Bowl</h3>
+              <span class="price">&#8377;250</span>
+            </div>
+            <p class="muted">Roasted seasonal vegetables, spiced chickpeas, and lemon-tahini dressing.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="hours" class="section">
+      <div class="container">
+        <h2 class="section-title">Visit Us</h2>
+        <div class="grid grid-2">
+          <div class="card">
+            <h3 class="card-title">Opening Hours</h3>
+            <p class="muted">Monday – Saturday: 8:00 AM – 8:30 PM</p>
+            <p class="muted">Sunday: 9:00 AM – 7:00 PM</p>
+          </div>
+          <div class="card">
+            <h3 class="card-title">Address &amp; Inquiries</h3>
+            <p class="muted">12 Sample Street, Sample City</p>
+            <p class="muted">Phone: +91 00000 00000 &middot; hello@example.com</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Green Leaf Cafe (Sample Website Demo) &middot; Fictional details for portfolio demonstration</p>
+    </div>
+  </footer>
+
+  <script>
+    const buttons = document.querySelectorAll('.filter-btn');
+    const items = document.querySelectorAll('#menu-list .card');
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+        buttons.forEach((b) => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+
+        items.forEach((item) => {
+          const match = filter === 'all' || item.getAttribute('data-category') === filter;
+          item.classList.toggle('is-hidden', !match);
+        });
+      });
+    });
+  </script>
+</body>
+</html>

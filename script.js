@@ -25,35 +25,35 @@ const SITE_CONFIG = {
   projects: [
     {
       title: "Cafe Website Demo",
-      // EDIT: Update description, tags, or redeployed neutral URL below
+      // EDIT: Update description, tags, or demo URL below
       description:
         "Helps cafe visitors browse seasonal menu highlights, opening hours, and location details from any phone.",
       image: "assets/cafe-hero.svg",
       imageAlt: "Website mockup for a cafe showing a header, hero section, and menu cards",
       tags: ["HTML", "CSS", "JavaScript"], // EDIT: Confirm/update tech tags used
-      liveUrl: "", // EDIT: Add your redeployed neutral demo URL here (e.g. "https://green-leaf-cafe.vercel.app")
+      liveUrl: "demos/cafe-demo.html",
       codeUrl: "", // EDIT: Add GitHub repository URL if public, or leave "" to hide the Code button
     },
     {
       title: "Coffee & Bakery Website Demo",
-      // EDIT: Update description, tags, or redeployed neutral URL below
+      // EDIT: Update description, tags, or demo URL below
       description:
         "Showcases coffee and pastry offerings with an inviting layout built to turn online visitors into walk-in guests.",
       image: "assets/coffee-cafe-hero.svg",
       imageAlt: "Website mockup for a coffee shop showing a banner and three menu category cards",
       tags: ["HTML", "CSS", "JavaScript"], // EDIT: Confirm/update tech tags used
-      liveUrl: "", // EDIT: Add your redeployed neutral demo URL here (e.g. "https://brew-and-bite.vercel.app")
+      liveUrl: "demos/coffee-bakery-demo.html",
       codeUrl: "", // EDIT: Add GitHub repository URL if public, or leave "" to hide the Code button
     },
     {
       title: "Dental Clinic Website Demo",
-      // EDIT: Update description, tags, or redeployed neutral URL below
+      // EDIT: Update description, tags, or demo URL below
       description:
         "Presents dental treatments, clinic services, and straightforward contact options for prospective patients.",
       image: "assets/clinic-hero.svg",
       imageAlt: "Website mockup for a dental clinic showing treatment cards and an appointment button",
       tags: ["HTML", "CSS", "JavaScript"], // EDIT: Confirm/update tech tags used
-      liveUrl: "", // EDIT: Add your redeployed neutral demo URL here (e.g. "https://smile-studio-clinic.vercel.app")
+      liveUrl: "demos/dental-clinic-demo.html",
       codeUrl: "", // EDIT: Add GitHub repository URL if public, or leave "" to hide the Code button
     },
   ],
@@ -167,8 +167,10 @@ function renderProjects() {
       const liveBtn = document.createElement("a");
       liveBtn.className = "btn btn-primary btn-sm";
       liveBtn.href = project.liveUrl;
-      liveBtn.target = "_blank";
-      liveBtn.rel = "noopener noreferrer";
+      if (/^https?:\/\//i.test(project.liveUrl)) {
+        liveBtn.target = "_blank";
+        liveBtn.rel = "noopener noreferrer";
+      }
       liveBtn.textContent = "Live demo";
       actions.appendChild(liveBtn);
     }

@@ -8,6 +8,7 @@ A fast, responsive, single-page static portfolio website for freelance web devel
 - `styles.css` — Mobile-first light theme, layout, and responsive styles
 - `script.js` — Editable `SITE_CONFIG` object, project card rendering, and mobile navigation
 - `assets/` — Project preview images (`cafe-hero.svg`, `coffee-cafe-hero.svg`, `clinic-hero.svg`, `favicon.svg`)
+- `demos/` — Anonymized interactive demo websites (`cafe-demo.html`, `coffee-bakery-demo.html`, `dental-clinic-demo.html`, `demo-base.css`)
 - `README.md` — Editing and deployment guide
 
 ## How to Edit Content
