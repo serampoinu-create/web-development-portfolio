@@ -31,7 +31,7 @@ const SITE_CONFIG = {
       image: "assets/cafe-hero.svg",
       imageAlt: "Website mockup for a cafe showing a header, hero section, and menu cards",
       tags: ["HTML", "CSS", "JavaScript"], // EDIT: Confirm/update tech tags used
-      liveUrl: "demos/cafe-demo.html",
+      liveUrl: "https://harvest-cafe.vercel.app",
       codeUrl: "", // EDIT: Add GitHub repository URL if public, or leave "" to hide the Code button
     },
     {
@@ -42,7 +42,7 @@ const SITE_CONFIG = {
       image: "assets/coffee-cafe-hero.svg",
       imageAlt: "Website mockup for a coffee shop showing a banner and three menu category cards",
       tags: ["HTML", "CSS", "JavaScript"], // EDIT: Confirm/update tech tags used
-      liveUrl: "demos/coffee-bakery-demo.html",
+      liveUrl: "https://fika-cafe-khaki.vercel.app",
       codeUrl: "", // EDIT: Add GitHub repository URL if public, or leave "" to hide the Code button
     },
     {
@@ -53,7 +53,7 @@ const SITE_CONFIG = {
       image: "assets/clinic-hero.svg",
       imageAlt: "Website mockup for a dental clinic showing treatment cards and an appointment button",
       tags: ["HTML", "CSS", "JavaScript"], // EDIT: Confirm/update tech tags used
-      liveUrl: "demos/dental-clinic-demo.html",
+      liveUrl: "https://serampoinu-create.github.io/dental-tree-braces-dental-care/",
       codeUrl: "", // EDIT: Add GitHub repository URL if public, or leave "" to hide the Code button
     },
   ],
