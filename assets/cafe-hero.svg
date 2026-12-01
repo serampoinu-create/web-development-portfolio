@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Website mockup for a cafe showing a header, hero section, coffee illustration, and menu cards">
+  <defs>
+    <linearGradient id="bg-cafe-1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F3EE"/>
+      <stop offset="100%" stop-color="#E7E2D8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg-cafe-1)"/>
+  <!-- Browser frame -->
+  <rect x="48" y="36" width="704" height="428" rx="14" fill="#FFFFFF" stroke="#D6D3CD" stroke-width="1.5"/>
+  <rect x="48" y="36" width="704" height="36" rx="14" fill="#F9F8F6"/>
+  <rect x="48" y="58" width="704" height="14" fill="#F9F8F6"/>
+  <line x1="48" y1="72" x2="752" y2="72" stroke="#E5E3DD" stroke-width="1"/>
+  <circle cx="72" cy="54" r="5" fill="#E2A89B"/>
+  <circle cx="90" cy="54" r="5" fill="#E8CF8E"/>
+  <circle cx="108" cy="54" r="5" fill="#9CC5A1"/>
+  <rect x="240" y="45" width="320" height="18" rx="9" fill="#EFECE6"/>
+  <text x="400" y="57" font-family="system-ui, sans-serif" font-size="10" fill="#6B6860" text-anchor="middle">green-leaf-cafe.example</text>
+  <!-- Nav -->
+  <text x="84" y="106" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#2F3E34">Green Leaf Cafe</text>
+  <rect x="520" y="96" width="42" height="8" rx="4" fill="#C9C5BC"/>
+  <rect x="576" y="96" width="42" height="8" rx="4" fill="#C9C5BC"/>
+  <rect x="634" y="90" width="82" height="22" rx="11" fill="#3D5A45"/>
+  <!-- Hero content -->
+  <rect x="84" y="142" width="110" height="20" rx="10" fill="#EBF2EC"/>
+  <text x="139" y="156" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#3D5A45" text-anchor="middle">FRESH &amp; LOCAL</text>
+  <rect x="84" y="178" width="280" height="22" rx="5" fill="#232B26"/>
+  <rect x="84" y="210" width="230" height="22" rx="5" fill="#232B26"/>
+  <rect x="84" y="248" width="260" height="10" rx="5" fill="#8A8882"/>
+  <rect x="84" y="266" width="210" height="10" rx="5" fill="#8A8882"/>
+  <rect x="84" y="296" width="118" height="34" rx="8" fill="#3D5A45"/>
+  <rect x="214" y="296" width="106" height="34" rx="8" fill="#F2F0EB" stroke="#D5D2CA"/>
+  <!-- Right hero visual card -->
+  <rect x="424" y="138" width="292" height="196" rx="12" fill="#EBF2EC"/>
+  <circle cx="570" cy="222" r="52" fill="#3D5A45" opacity="0.14"/>
+  <path d="M542 238 C542 206, 598 206, 598 238 L592 258 C590 264, 550 264, 548 258 Z" fill="#3D5A45"/>
+  <path d="M598 220 C614 220, 614 242, 595 244" fill="none" stroke="#3D5A45" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="570" cy="264" rx="44" ry="6" fill="#C7D8CA"/>
+  <text x="570" y="308" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2F3E34" text-anchor="middle">Seasonal Menu &amp; Table Info</text>
+  <!-- Bottom menu strip -->
+  <rect x="84" y="362" width="194" height="72" rx="10" fill="#FAF9F6" stroke="#E7E4DC"/>
+  <rect x="100" y="378" width="90" height="10" rx="4" fill="#3D5A45"/>
+  <rect x="100" y="398" width="140" height="8" rx="4" fill="#B6B2A8"/>
+  <rect x="100" y="414" width="100" height="8" rx="4" fill="#D5D1C8"/>
+
+  <rect x="303" y="362" width="194" height="72" rx="10" fill="#FAF9F6" stroke="#E7E4DC"/>
+  <rect x="319" y="378" width="98" height="10" rx="4" fill="#3D5A45"/>
+  <rect x="319" y="398" width="140" height="8" rx="4" fill="#B6B2A8"/>
+  <rect x="319" y="414" width="110" height="8" rx="4" fill="#D5D1C8"/>
+
+  <rect x="522" y="362" width="194" height="72" rx="10" fill="#FAF9F6" stroke="#E7E4DC"/>
+  <rect x="538" y="378" width="84" height="10" rx="4" fill="#3D5A45"/>
+  <rect x="538" y="398" width="140" height="8" rx="4" fill="#B6B2A8"/>
+  <rect x="538" y="414" width="96" height="8" rx="4" fill="#D5D1C8"/>
+</svg>

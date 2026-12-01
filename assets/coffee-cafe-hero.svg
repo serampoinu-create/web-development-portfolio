@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Website mockup for a coffee shop showing a centered banner and three menu category cards">
+  <defs>
+    <linearGradient id="bg-cafe-2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7EFE7"/>
+      <stop offset="100%" stop-color="#EBDDD0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg-cafe-2)"/>
+  <!-- Browser frame -->
+  <rect x="48" y="36" width="704" height="428" rx="14" fill="#FFFFFF" stroke="#DFD2C5" stroke-width="1.5"/>
+  <rect x="48" y="36" width="704" height="36" rx="14" fill="#FCF9F6"/>
+  <rect x="48" y="58" width="704" height="14" fill="#FCF9F6"/>
+  <line x1="48" y1="72" x2="752" y2="72" stroke="#EDE3D9" stroke-width="1"/>
+  <circle cx="72" cy="54" r="5" fill="#E2A89B"/>
+  <circle cx="90" cy="54" r="5" fill="#E8CF8E"/>
+  <circle cx="108" cy="54" r="5" fill="#9CC5A1"/>
+  <rect x="230" y="45" width="340" height="18" rx="9" fill="#F3EAE1"/>
+  <text x="400" y="57" font-family="system-ui, sans-serif" font-size="10" fill="#7A6554" text-anchor="middle">brew-and-bite.example</text>
+  <!-- Nav -->
+  <text x="84" y="106" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#5A3924">BREW &amp; BITE CAFE</text>
+  <rect x="498" y="96" width="44" height="8" rx="4" fill="#D5C2B2"/>
+  <rect x="556" y="96" width="44" height="8" rx="4" fill="#D5C2B2"/>
+  <rect x="614" y="90" width="102" height="22" rx="11" fill="#8C5332"/>
+  <!-- Centered hero banner -->
+  <rect x="84" y="136" width="632" height="168" rx="12" fill="#FDF8F3" stroke="#EDE1D5"/>
+  <rect x="330" y="158" width="140" height="20" rx="10" fill="#F2E2D4"/>
+  <text x="400" y="172" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#8C5332" text-anchor="middle">COFFEE &amp; PASTRIES</text>
+  <rect x="210" y="192" width="380" height="22" rx="5" fill="#3D2618"/>
+  <rect x="255" y="224" width="290" height="10" rx="5" fill="#9A8372"/>
+  <rect x="315" y="250" width="170" height="34" rx="8" fill="#8C5332"/>
+  <!-- Menu cards -->
+  <rect x="84" y="324" width="196" height="114" rx="10" fill="#FFFFFF" stroke="#EDE1D5"/>
+  <circle cx="122" cy="360" r="18" fill="#F5E6D8"/>
+  <circle cx="122" cy="360" r="9" fill="#8C5332"/>
+  <rect x="152" y="350" width="96" height="10" rx="4" fill="#3D2618"/>
+  <rect x="152" y="368" width="68" height="8" rx="4" fill="#B59F8E"/>
+  <rect x="104" y="398" width="156" height="8" rx="4" fill="#E8DDD3"/>
+  <rect x="104" y="414" width="116" height="8" rx="4" fill="#E8DDD3"/>
+
+  <rect x="302" y="324" width="196" height="114" rx="10" fill="#FFFFFF" stroke="#EDE1D5"/>
+  <circle cx="340" cy="360" r="18" fill="#F5E6D8"/>
+  <rect x="332" y="352" width="16" height="16" rx="4" fill="#8C5332"/>
+  <rect x="370" y="350" width="96" height="10" rx="4" fill="#3D2618"/>
+  <rect x="370" y="368" width="68" height="8" rx="4" fill="#B59F8E"/>
+  <rect x="322" y="398" width="156" height="8" rx="4" fill="#E8DDD3"/>
+  <rect x="322" y="414" width="124" height="8" rx="4" fill="#E8DDD3"/>
+
+  <rect x="520" y="324" width="196" height="114" rx="10" fill="#FFFFFF" stroke="#EDE1D5"/>
+  <circle cx="558" cy="360" r="18" fill="#F5E6D8"/>
+  <path d="M550 366 L558 350 L566 366 Z" fill="#8C5332"/>
+  <rect x="588" y="350" width="96" height="10" rx="4" fill="#3D2618"/>
+  <rect x="588" y="368" width="68" height="8" rx="4" fill="#B59F8E"/>
+  <rect x="540" y="398" width="156" height="8" rx="4" fill="#E8DDD3"/>
+  <rect x="540" y="414" width="108" height="8" rx="4" fill="#E8DDD3"/>
+</svg>

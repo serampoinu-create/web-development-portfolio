@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Poinunganba Seram — Freelance Web Developer in Imphal, Manipur, India. Building fast, clean, responsive websites for local businesses and clients." />
+  <title>Poinunganba Seram — Web Developer</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Google Fonts: limited to weights actually used, with display=swap -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Poinunganba Seram Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span data-bind="name">Poinunganba Seram</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Hero Section -->
+    <section class="hero section" aria-labelledby="hero-heading">
+      <div class="container hero-container">
+        <h1 id="hero-heading" class="hero-title">
+          <span data-bind="name">Poinunganba Seram</span>
+          <span class="hero-role" data-bind="title">Web Developer</span>
+        </h1>
+
+        <p class="hero-subtitle" data-bind="intro">
+          BCA student building websites for local businesses and clients. I turn ideas into fast, clean, responsive sites.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View my work</a>
+          <a href="#contact" class="btn btn-secondary">Contact me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Section -->
+    <section id="about" class="section section-alt" aria-labelledby="about-heading">
+      <div class="container narrow-container">
+        <p class="section-eyebrow">About</p>
+        <h2 id="about-heading" class="section-title">A practical partner for your online presence</h2>
+        <div class="about-card">
+          <p>
+            I'm Poinunganba Seram, a BCA student at NIELIT Imphal with a focus on building straightforward, dependable websites for local businesses and independent clients. Alongside web development, I have hands-on experience in AI and transcription work, which has sharpened my attention to detail, accuracy, and clear communication.
+          </p>
+          <p>
+            I care about sites that load quickly on mobile data, look clean on every screen size, and make it effortless for your customers to check your menu, services, or contact info. I'm currently available for freelance projects and happy to help bring your next website online.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Services Section -->
+    <section id="services" class="section" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Services</p>
+          <h2 id="services-heading" class="section-title">What I can build for you</h2>
+        </div>
+
+        <ul class="services-grid">
+          <li class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <div>
+              <h3 class="service-title">Business websites</h3>
+              <p class="service-desc">Clean multi-section sites that build trust and turn visitors into customer inquiries.</p>
+            </div>
+          </li>
+
+          <li class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <div>
+              <h3 class="service-title">Landing pages</h3>
+              <p class="service-desc">Focused single-page layouts designed to highlight a product, event, or offer.</p>
+            </div>
+          </li>
+
+          <li class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+            </div>
+            <div>
+              <h3 class="service-title">Restaurant and cafe websites</h3>
+              <p class="service-desc">Mobile-friendly menus, hours, and directions so diners can find and visit you easily.</p>
+            </div>
+          </li>
+
+          <li class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <div>
+              <h3 class="service-title">Clinic and service-business websites</h3>
+              <p class="service-desc">Clear service breakdowns and direct booking links that make scheduling simple.</p>
+            </div>
+          </li>
+
+          <li class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <div>
+              <h3 class="service-title">Small web apps</h3>
+              <p class="service-desc">Lightweight interactive tools, calculators, and custom forms built for everyday tasks.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. Projects Section -->
+    <section id="projects" class="section section-alt" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Projects</p>
+          <h2 id="projects-heading" class="section-title">Selected client &amp; demo work</h2>
+        </div>
+
+        <!-- Project cards are rendered from SITE_CONFIG.projects in script.js -->
+        <div id="projects-grid" class="projects-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 5. Skills & 6. Certifications Section -->
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Skills &amp; Credentials</p>
+          <h2 id="skills-heading" class="section-title">Tools I work with</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3 class="skill-group-title">Frontend</h3>
+            <ul class="tag-list">
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+              <li class="tag">JavaScript</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-group-title">Tools</h3>
+            <ul class="tag-list">
+              <li class="tag">Git</li>
+              <li class="tag">GitHub</li>
+              <li class="tag">Vercel</li>
+              <li class="tag">VS Code</li>
+              <li class="tag">Antigravity</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-group-title">Other</h3>
+            <ul class="tag-list">
+              <li class="tag">Basic cloud familiarity</li>
+              <li class="tag">AI/ML familiarity</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact Section -->
+    <section id="contact" class="section section-alt" aria-labelledby="contact-heading">
+      <div class="container narrow-container">
+        <div class="contact-card">
+          <p class="section-eyebrow">Contact</p>
+          <h2 id="contact-heading" class="section-title">Have a website idea? Let's talk.</h2>
+          <p class="contact-subtitle">
+            Reach out by email or WhatsApp to tell me about your business and what you need built.
+          </p>
+
+          <div class="contact-actions">
+            <a id="contact-email-btn" href="mailto:serampoinu@gmail.com" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>Email me</span>
+            </a>
+
+            <a id="contact-whatsapp-btn" href="https://wa.me/6009120058" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              <span>WhatsApp</span>
+            </a>
+
+            <a id="contact-github-link" href="https://github.com/serampoinu-create" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+
+          <p id="contact-meta" class="contact-meta"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <p>&copy; <span id="footer-year">2026</span> <span data-bind="name">Poinunganba Seram</span></p>
+      <p>Built with care in Imphal</p>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Quick-Contact Bar (hidden on tablet/desktop) -->
+  <div class="mobile-contact-bar" role="region" aria-label="Quick contact actions">
+    <a id="mobile-whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary mobile-contact-btn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+    <a id="mobile-email-btn" href="#" class="btn btn-secondary mobile-contact-btn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+      <span>Email</span>
+    </a>
+  </div>
+</body>
+</html>
